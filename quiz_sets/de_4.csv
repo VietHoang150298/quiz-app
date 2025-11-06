@@ -1,0 +1,176 @@
+﻿question,A,B,C,D,answer
+A tester created a decision table (DT) given below. While reviewing the DT some of the actions for the given conditions were found to be incorrect. The user is trying to view the profile which of the given conditions has CORRECT action(s) listed?,C1,C2,C3,C4,B
+Which of the following is NOT a typical debugging activity when a failure is triggered by dynamic testing?,Adding new test cases,Diagnosing the root cause,Fixing the cause,Reproducing the failure,A
+An agile software development organization has recently hired a senior tester. The organization has distributed teams spread across time zones. They need to share test status with various stakeholders including upper management and customers at a regular interval. Which of the following statements seems to be correct with regards to the communication?,"Since the stakeholders include upper management, formal reports delivered face-to-face are critical",Since the stakeholders include customers frequent informal communication without a specific frequency works better,Distributed nature of teams working in various time zones means email communication will work better.,Agile nature of the project means very less documentation and hence the status need not be documented and shared in a formal manner,C
+"Consider the following defect report for an Exam Booking System.
+
+Defect ID: ST1041 | Title: Unable to cancel an exam booking | Severity: Very High | Priority: Very High | Environment: Windows 10, Firefox
+
+Description: When attempting to cancel an exam booking using the cancel exam feature, the system does not cancel the exam even though it shows a message that the exam has been cancelled.
+
+Which ONE of the following indicates the information that should be added to the description for reproducing the defect easily?",Repeating the test case with different browsers and logging a separate defect for each one of them.,The defect Id used is alphanumeric in nature. It should be a number only.,Providing better severity and priority. It is not clear why this is a high severity problem as the exams can be booked without any problem.,Providing exact steps that lead to this defect. It is not clear from the description if this is a problem for any scheduled exam or for a specific user.,D
+"Calculate the measurement error SD for the following estimates done using three-point estimation technique:
+
+Most optimistic effort (a) -120 person days
+Most likely effort (m) -180 person days
+Most pessimistic effort (b) - 240 person days",20,120,180,197,A
+"Scenario “Big Drop”:
+
+The management of the company “The Big Drop” has instructed the Product Team to configure the discounts in the sales terminals so that frequent customers receive an additional discount on top of a bulk discount, based on the following table.
+
+
+
+
+You must design test cases to represent all POSSIBLE and REAL business scenarios. Test cases should be generated using the input data provided in the table above.
+
+How many POSSIBLE decision rules can be extracted from the table above?",5 decision rules,6 decision rules,32 decision rules,8 decision rules,B
+Which ONE of the following options is a PRODUCT risk and NOT a PROJECT risk?,"Incorrect calculation logic in the software, leading to inaccurate results.","Poor communication between team members, making project management more difficult.",Staff shortages in the project leading to scheduling problems.,Delays in the delivery of work products by the project team.,A
+"Consider the following iteration planning tasks where a tester can provide value:
+
+• Break down user stories into tasks (particularly testing tasks)
+• Estimate test effort for all testing tasks
+• Identify and refine functional and non-functional aspects of the test object.
+
+Which ONE of the following tasks should be ADDED to the above list?",Determining the test strategy,Participating in the detailed risk analysis of user stories and determining their testability,Planning the testing for the release,Writing testable user stories and acceptance criteria,B
+Which ONE of the following options MOST ACCURATELY describes statement testing?,"In statement testing, the coverage items are control flow transfers between branches. The aim is to design test cases to exercise branches in the code until an acceptable level of coverage is achieved, expressed as a percentage.","In statement testing, the coverage items are decisions and statements. The aim is to design test cases that exercise statements in the code until an acceptable level of coverage is achieved, expressed as a percentage.","In statement testing, the coverage items are branches, and the aim is to design test cases to exercise branches in the code until an acceptable level of coverage is achieved, expressed as a percentage.","In statement testing, the coverage items are executable statements. The aim is to design test cases that exercise statements in the code until an acceptable level of coverage is achieved, expressed as a percentage.",D
+"Scenario “Happy Tomatoes”
+
+An intelligent application for agricultural use incorporates temperature sensors located at different points of an enclosure. The sensors measure and record the temperature at regular intervals and extract the statistical values for these measurements. These values include the average daily temperature.
+
+A new variety of tomatoes is currently being grown and the “World Organization for Happy Tomatoes” has established temperature ranges related to vegetative development.
+
+When the system establishes that the average temperature is within a specific range, it emits a value that will be used to monitor and control the crop.
+
+
+
+Using the Boundary Value Analysis technique (in its two-point variant), identify the set of input values that provides the HIGHEST coverage.","{7, 8, 21, 22, 29, 30}","{7, 8, 22, 23, 29, 30}","{6, 7, 8, 21, 22, 29, 31}","{6, 7, 21, 22, 29, 30}",C
+"Scenario “Happy Tomatoes”
+
+An intelligent application for agricultural use incorporates temperature sensors located at different points of an enclosure. The sensors measure and record the temperature at regular intervals and extract the statistical values for these measurements. These values include the average daily temperature.
+
+A new variety of tomatoes is currently being grown and the “World Organization for Happy Tomatoes” has established temperature ranges related to vegetative development.
+
+When the system establishes that the average temperature is within a specific range, it emits a value that will be used to monitor and control the crop.
+
+
+
+When running test case TC_59 the actual result for t = 35 degrees Celsius is OUTPUT = X. Which information should NOT be included in the defect report?",Identification of the test object and test environment,A concise title and a short summary of the defect being reported,Description of the structure of the test team,Expected results and actual results,C
+"Scenario “Happy Tomatoes”
+
+An intelligent application for agricultural use incorporates temperature sensors located at different points of an enclosure. The sensors measure and record the temperature at regular intervals and extract the statistical values for these measurements. These values include the average daily temperature.
+
+A new variety of tomatoes is currently being grown and the “World Organization for Happy Tomatoes” has established temperature ranges related to vegetative development.
+
+When the system establishes that the average temperature is within a specific range, it emits a value that will be used to monitor and control the crop.
+
+
+
+Using the equivalence partitioning technique, identify the set of input values that provides the HIGHEST coverage.","{7, 10, 21, 40}","{8, 10, 25, 40}","{7, 10, 25, 29}","{7, 10, 25, 40}",D
+Which ONE of the following options CANNOT be subjected to static analysis?,COTS (Commercial off-the-shelf),Source code,BPMN (Business Process Modeling and Notation) models,UML (Unified Modeling Language) models,A
+Which ONE of the following statements about the objectives of confirmation and regression testing is the BEST?,The purpose of confirmation testing is to confirm that the defect giving rise to a failure has been successfully fixed. The regression test aims to ensure that no defects have been introduced or discovered in unmodified areas of the software as a result of the changes made.,The purpose of confirmation testing is to confirm that the defect giving rise to a failure has been satisfactorily fixed. The regression test aims to ensure that no defects have been introduced or discovered in modified areas of the software as a result of the changes made.,Confirmation testing aims to confirm that the observed failure is not a false positive. The regression test aims to ensure that no defects have been introduced or discovered in unmodified areas of the software as a result of the changes made.,The purpose of regression testing is to confirm that the defect giving rise to a failure has been satisfactorily resolved. The purpose of the confirmation testing is to ensure that no defects have been introduced or discovered in unmodified areas of the software as a result of the changes made.,A
+"Consider the following list of possible benefits of retrospectives (A to D):
+
+[A] Team bonding and learning
+[B] Increased test effectiveness/efficiency
+[C] Improved quality of the test basis
+[D] Better cooperation between development and testing
+
+... and the list of possible characteristics of retrospectives (1 to 4) that enable achieving these benefits:
+
+1. The possibility of implementing suggestions for process improvement
+2. The opportunity to raise problems and propose points for improvement
+3. The regular review and optimization of the collaboration between team members
+4. The possibility of addressing and solving deficiencies in the extent and quality of the requirements
+
+Which ONE of the following options presents the BEST mapping between benefits and characteristics from retrospectives?",A1 – B4 – C3 – D2,A2 – B1 – C4 – D3,A4 – B3 – C2 – D1,A3 – B2 – C1 – D4,B
+Which ONE of the following options explains a benefit of independent testing the BEST?,The testers can be isolated from the development team and thus avoid acquiring the same bias as the developers.,Independent testers may lack information regarding the test object.,Independent testers are likely to recognize different types of failures compared to developers.,Developers may lose a sense of responsibility for the quality of the product they develop.,C
+Which ONE of the following options is NOT a test objective?,Verifying whether specified requirements have been fulfilled,Triggering failures and finding defects,Finding errors,Validating whether the test object is complete and works as expected by the stakeholders,C
+Consider the following statements (I to V) about software testing:,"Statements I, III, and IV","Statements II, IV, and V","Statements I, II, and IV","Statements II, III, and V I. Can be applied to non-executable work products.
+II. Can be used to measure performance efficiency.
+III. Can lead to the detection of defects.
+IV. Can find defects directly.
+V. Can identify unexpected behaviors caused by potential defects.
+
+Which ONE of the following options is the list that characterizes static tests the BEST?",A
+Which ONE of the following options MOST ACCURATELY describes the activities of “testing” and “debugging”?,"Testing triggers a failure that is caused by a defect in the software, whereas debugging is concerned with finding the causes of this failure (defects), analyzing these causes, and eliminating them.","Testing triggers a failure that is caused by a defect in the software, whereas debugging is concerned with finding the causes of this failure (defects), analyzing these causes, and reproducing them.","Testing identifies a defect that is caused by an error in the software, whereas debugging is concerned with finding the causes of this defect, analyzing these causes, and eliminating them.","Testing triggers a defect that is caused by an error in the software, whereas debugging is concerned with finding the causes of this defect, analyzing these causes, and eliminating them.",A
+"The following state transition diagram describes the behavior of a control system in terms of its possible modes of operation. The initial start state will be the “NORMAL MODE”.
+
+
+
+Which ONE of the following test cases covers an INVALID sequence?",NORMAL MODE >> DIAGNOSTIC MODE >> DEGRADED MODE >> EMERGENCY MODE >> DIAGNOSTIC MODE >> NORMAL MODE >> DIAGNOSTIC MODE,NORMAL MODE >> DEGRADED MODE >> NORMAL MODE >> DIAGNOSTIC MODE >> DEGRADED MODE >> EMERGENCY MODE >> DIAGNOSTIC MODE,NORMAL MODE >> DIAGNOSTIC MODE >> DEGRADED MODE >> EMERGENCY MODE >> DIAGNOSTIC MODE >> NORMAL MODE >> DEGRADED MODE,NORMAL MODE >> DIAGNOSTIC MODE >> NORMAL MODE >> DIAGNOSTIC MODE >> EMERGENCY MODE >> DIAGNOSTIC MODE >> NORMAL MODE,A
+"As a result of the joint evaluation of a product version with the customer, it has been concluded that it would be appropriate to retrieve an earlier version of the product and carry out a benchmark. Depending on the result, further development will be carried out based on the current version or the retrieved version.
+
+Which mechanism, process, and/or technique will allow the specific version (including the testing work products) of a given software product to be restored?",Defect management,Configuration management,Change management,Risk management,B
+"Which ONE of the following tools would be MOST SUITABLE for facilitating the creation of test cases, test data, and test procedures?","Test design and implementation tools are specifically designed for creating test cases, test data, and test procedures.",Static testing tools as they assist the tester in conducting reviews and static analysis.,"DevOps tools, as they support the automated build process and CI/C",Test execution and coverage tools facilitate the automated execution of tests and the measurement of test coverage.,A
+"Your organization's test strategy states that it is desirable to use more than one method for estimating the test effort. You are responsible for establishing the test effort for the next project. Based on historical information, the type of project you are going to estimate has a development-to-test effort ratio of 5:3.
+
+The initial estimate of the development effort is 450 person-days.
+
+Which ONE of the following options corresponds to the estimated test effort using the ratio-based method?",750 person-days,180 person-days,720 person-days,270 person-days,D
+"User Story:
+
+As a member of the “Agnotoly” association, I want to be able to pay the association's dues through an automatic payment method so that I can forget about payment deadlines.
+
+Acceptance Criteria:
+
+• The member can only pay with “Agnosis Master” credit card.
+• The member must register their cell phone number.
+• The member must register the credit card in the association's payment system.
+• The member must select one of the following credit card payment methods: monthly or annual.
+• For the payment system to proceed with the transaction, the member must accept the terms and conditions applicable to the selected payment method (monthly or annual payment).
+• If the member accepts the terms and conditions, the payment system sends a message to the member's mobile/cell phone with a one-time password and prompts the member to enter the one-time password.
+• The payment method is registered in the association's payment system once the one-time key sent by the payment system is verified.
+• Once the payment method is registered, the association's payment system will charge the member on the first business day of the following month.
+
+Remark:
+
+The payment method registration is a transactional process; therefore, if the acceptance criteria 1 through 7 are not met, the payment system will revert to its previous state and will not maintain any information that may have been entered.
+
+In the test cycle that has just ended, the following objectives have been achieved:
+
+• Members of the association have been able to pay association dues with the credit card.
+• Dues payments have been made on a monthly basis and for more than a year since the initial payment.
+
+
+Which ONE of the following options identifies the acceptance criteria that has NOT been fully covered during the above test cycle?",Acceptance criteria 8 has not been fully covered during the above test cycle.,Acceptance criteria 4 has not been fully covered during the above test cycle.,All acceptance criteria have been fully covered during the above test cycle.,Acceptance criteria 6 has not been fully covered during the above test cycle.,A
+Which ONE of the following activities TYPICALLY belongs to the planning phase of the review process?,A separate defect report is created for each identified defect so that corrective actions can be tracked.,"Each reviewer conducts an individual review to identify anomalies, recommendations, and questions.","The purpose and scope of the review are defined, as well as the work product to be reviewed and the exit criteria.",The reviewers analyze and discuss the anomalies found during the review in a joint meeting.,C
+Which ONE of the following options is a practice that does NOT TYPICALLY correspond to a shift left approach?,Reviewing the specification from the perspective of testing.,Write the test cases before writing the code and run the code in a test harness during code implementation.,Using continuous integration (CI) and even better continuous delivery (CD).,Performing non-functional testing starting at the system test level.,D
+Consider the following list of activities (I to V):,"Activities III, IV, and V",Activities II and V,Activities I and V,"Activities I, III, and IV I. Test design
+I. Test planning
+III. Review test basis
+IV. Be a facilitator of a peer review
+V. Test monitoring and control
+
+Which ONE of the following options identifies the activities that the test management role is MAINLY focused on?",B
+Which ONE of the following options CORRECTLY describes one of the seven principles of the testing process?,The objective of testing is to implement exhaustive testing and execute as many test cases as possible.,Exhaustive testing can only be carried out using behavior-based techniques.,It is impossible to test all possible combinations of inputs and preconditions of a system.,Automated testing enables exhaustive testing.,C
+"Consider the following table, which contains information about test cases from the test management system:
+
+
+
+Where:
+• REQ stands for REQuirement
+• TC stands for Test Case
+• TC 60 depends on REQ 1
+• TC 80 depends on REQ 2
+• The priority of the requirement is inherited by the test case
+• The priority varies from 1 to 5
+• Priority 5 is the highest priority
+
+Which ONE of the following options organizes the test cases based on the statement coverage strategy, while considering practical constraints?",{TC 20; TC 30; TC 10; TC 40; TC 50; TC 70; TC 60; TC 80; TC 90},{TC 10; TC 30; TC 20; TC 60; TC 40; TC 80; TC 90; TC 50; TC 70},{TC 80; TC 70; TC 50; TC 60; TC 20; TC 30; TC 10; TC 40; TC 90},{TC 60; TC 80; TC 40; TC 90; TC 50; TC 10; TC 70; TC 30; TC 20},B
+Which ONE of the following work products TYPICALLY belongs to test execution?,Test logs that document the results of test execution.,Automated test scripts used for test execution.,A test plan that describes the test strategy and test objectives.,A list of test conditions prioritized during test analysis.,A
+Which ONE of the following statements would you expect to be the MOST DIRECT advantage of the whole-team approach?,"Capitalizing on the combined skills of business representatives, testers, and developers working together to contribute to project success.",Reducing the involvement of business representatives because of enhanced communication and collaboration between testers and developers.,Avoiding requirements misunderstandings that may not have been detected until dynamic testing when they are more expensive to fix.,"Having an automated build and test process, at least once a day, that detects integration errors early and quickly.",A
+"Which ONE of the following roles is responsible for mediating, managing time, and generating a safe review environment in which everyone can speak freely?",Manager,Reviewer,Review leader,Moderator,D
+Which ONE of the following elements is TYPICALLY used to guide testing during exploratory testing?,A test charter that defines the testing objectives for the test session.,A comprehensive specification that must be fully available before testing begins.,A detailed test script that prescribes all the steps to be performed.,A predefined test case that must be executed exactly as documented.,A
+Which ONE of the following statements BEST applies checklist-based testing?,Checklists should contain general guidelines to ensure that all aspects of the software are covered.,Checklists should contain specific test conditions that can be individually and directly checked.,Checklists should primarily consist of automated test cases to maximize efficiency.,"Checklists should be used exclusively for functional testing, as they are unsuitable for non-functional testing.",B
+Which ONE of the following options corresponds to an activity in the testing process in which testable features are identified?,Test design,Test analysis,Test implementation,Test execution,B
+Which ONE of the following options MOST ACCURATELY describes branch testing?,"In branch testing, the coverage items are executable statements. The aim is to design test cases that exercise statements in the code until an acceptable level of coverage is achieved, expressed as a percentage.","In branch testing, the coverage items are control flow transfers between decisions, and the aim is to design test cases to exercise flow transfers in the code until an acceptable level of coverage is achieved. Coverage is measured as the number of branches exercised by the test cases divided by the total number of branches expressed as a percentage.","In branch testing, the coverage items are branches, and the aim is to design test cases to exercise branches in the code until an acceptable level of coverage is achieved. Coverage is measured as the number of branches exercised by the test cases divided by the total number of branches expressed as a percentage.","In branch testing, the coverage items are executable decisions. The aim is to design test cases that exercise statements in the code until an acceptable level of coverage is achieved. Coverage is expressed as a percentage.",C
+Which ONE of the following is a GOOD testing practice that is INDEPENDENT of the chosen SDLC (Software Development Life Cycle) model?,Testers are involved in reviewing work products as soon as the final version of this documentation is available so that this earlier testing and defect detection can support the “shift-left” strategy.,"Test analysis and design for a specific test level begin during the corresponding development phase of the SDLC, allowing testing to follow the principle of late testing.","For every software development activity, there is a corresponding testing activity, ensuring that all development activities are subject to quality assurance.","Different test levels have specific and overlapping test objectives, allowing tests to be appropriate to specific test object types while managing redundancy.",D
+Which ONE of the following options is NOT a benefit of test automation?,Reduced test execution times,More objective assessment,Prevention of simple human errors,Eliminating completely the need for manual testing,D
+Which ONE of the following elements is TYPICALLY NOT part of a test progress report?,Obstacles and their workarounds,A detailed assessment of product quality,Test metrics to show the current status of the test process,New or changed risks,B
+Consider the following statements about acceptance test levels (I to V):,"Statements I, III, and V","Statements II, IV, and V",Statements II and V,"Statements I and IV I. Acceptance test levels focus on validating and demonstrating readiness for deployment.
+II. Acceptance test levels must be performed by an independent test team.
+III. Acceptance test levels often require specific support, such as test harnesses.
+IV. Acceptance test levels ideally should be performed by the intended users.
+V. Acceptance test levels use component specifications as the test basis for the system.
+
+Which ONE of the following options contains the statements (I - V) that MOST ACCURATELY characterize acceptance test levels?",D
