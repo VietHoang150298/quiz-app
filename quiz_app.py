@@ -48,6 +48,7 @@ for i, row in df.iterrows():
     choice = st.radio(
         f"Chọn đáp án cho câu {i+1}:",
         options.keys(),
+        format_func=lambda x: f"{x}. {options[x]}",
         key=f"q_{i}"
     )
 
@@ -55,10 +56,25 @@ for i, row in df.iterrows():
 
 # ✅ Nộp bài
 if st.button("Nộp bài"):
+
+    # ---------------------------------------------------------------
+    # ✅ 1) TÍNH ĐIỂM VÀ HIỂN THỊ NGAY
+    # ---------------------------------------------------------------
     correct = 0
+    for i in range(num_questions):
+        if st.session_state.user_answers.get(i) == df.loc[i, "answer"]:
+            correct += 1
+
+    st.subheader(f"🎉 **Điểm của bạn: {correct}/{num_questions}**")
+    st.write("---")
+
+    # ---------------------------------------------------------------
+    # ✅ 2) HIỂN THỊ CHI TIẾT TỪNG CÂU
+    # ---------------------------------------------------------------
     st.subheader("✅ KẾT QUẢ CHI TIẾT")
 
     for i in range(num_questions):
+
         st.write(f"### Câu {i+1}: {df.loc[i, 'question']}")
 
         user_ans = st.session_state.user_answers.get(i, "Không chọn")
@@ -73,20 +89,14 @@ if st.button("Nộp bài"):
 
         # ✅ Hiển thị A/B/C/D với highlight
         for opt_key, opt_text in options.items():
+
             if opt_key == correct_ans:
                 st.markdown(f"✅ **{opt_key}. {opt_text}** (Đáp án đúng)")
+
             elif opt_key == user_ans:
                 st.markdown(f"❌ **{opt_key}. {opt_text}** (Bạn chọn sai)")
+
             else:
                 st.markdown(f"- {opt_key}. {opt_text}")
 
-        # ✅ Kết luận đúng / sai
-        if user_ans == correct_ans:
-            st.success(f"✅ Câu {i+1}: ĐÚNG")
-            correct += 1
-        else:
-            st.error(f"❌ Câu {i+1}: SAI — Đáp án đúng là {correct_ans}")
-
         st.write("---")
-
-    st.subheader(f"🎉 Điểm của bạn: **{correct}/{num_questions}**")
