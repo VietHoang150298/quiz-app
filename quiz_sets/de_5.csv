@@ -1,19 +1,19 @@
-﻿question,A,B,C,D,answer
-Which ONE of the following options BEST characterizes the Behavior-Driven Development (BDD) approach?,Expresses the desired behavior of an application with test cases written in a simple form of natural language that is easy to understand by stakeholders — usually using the Preconditions/Input Values/Process/Output Values/Postconditions format. Test cases are then automatically translated into executable tests.,Expresses the desired behavior of an application with test cases written in a simple form of natural language that is easy to understand by stakeholders — usually using the Given/When/Then format. Test cases are then automatically translated into executable tests.,Derives tests from acceptance criteria as part of the system design process. Tests are written before the part of the application is developed to satisfy the tests. Tests will persist as automated tests to ensure code maintainability in future adaptions/refactoring.,Derives tests from acceptance criteria as part of the system design process. Tests are written before the part of the application is developed to satisfy the tests. Tests may persist as automated tests to ensure the code quality in future adaptions/refactoring.,B
-Which ONE of the following elements is TYPICALLY part of the test plan?,The budget and schedule for the test project.,A detailed analysis of the defects found and their causes.,A detailed report on the test results after the test project is completed.,A list of test logs from the test execution.,A
-Which ONE of the following options identifies the perspectives through which a collective authorship process generates a shared vision of user stories?,"Product owner, development, and testing","Business, architecture, and testing","Business, development, and testing","Business, development, and acceptance testing",C
-Which ONE of the following options BEST describes the third test quadrant (3)?,This test quadrant contains smoke tests and non-functional tests (except usability tests). These tests are often automated.,"This test quadrant is business-facing and criticizes the system. It contains exploratory testing, usability testing, and user acceptance testing.","This test quadrant contains functional tests, examples, user story tests, user experience prototypes, API testing, and simulations. These tests check the acceptance criteria and can be manual or automated.",This test quadrant is technology-facing and supports the team. These tests should be automated and included in the continuous integration (CI) process.,C
-Which ONE of the following options BEST describes black-box test techniques?,Black-Box testing techniques are based on experience with the test object without knowing the internal structure.,"In Black-Box testing techniques, test cases are created based on the software's implementation.",Black-box testing techniques are based on analyzing the test object's specified and implied behavior without knowledge of its internal data structure.,Black-box testing techniques involve analyzing the specified behavior of the test object without knowledge of its internal structure.,D
-Which of the following is a typical test objective?,To fix defects efficiently and effectively,To ensure the software is free of defects,To verify that the software meets specified requirements,To confirm that all possible input combinations have been tested,C
+﻿question,A,B,C,D,answer,Q_keyword,A_keyword
+Which ONE of the following options BEST characterizes the Behavior-Driven Development (BDD) approach?,Expresses the desired behavior of an application with test cases written in a simple form of natural language that is easy to understand by stakeholders — usually using the Preconditions/Input Values/Process/Output Values/Postconditions format. Test cases are then automatically translated into executable tests.,Expresses the desired behavior of an application with test cases written in a simple form of natural language that is easy to understand by stakeholders — usually using the Given/When/Then format. Test cases are then automatically translated into executable tests.,Derives tests from acceptance criteria as part of the system design process. Tests are written before the part of the application is developed to satisfy the tests. Tests will persist as automated tests to ensure code maintainability in future adaptions/refactoring.,Derives tests from acceptance criteria as part of the system design process. Tests are written before the part of the application is developed to satisfy the tests. Tests may persist as automated tests to ensure the code quality in future adaptions/refactoring.,B,,Given/When/Then
+Which ONE of the following elements is TYPICALLY part of the test plan?,The budget and schedule for the test project.,A detailed analysis of the defects found and their causes.,A detailed report on the test results after the test project is completed.,A list of test logs from the test execution.,A,,The budget
+Which ONE of the following options identifies the perspectives through which a collective authorship process generates a shared vision of user stories?,"Product owner, development, and testing","Business, architecture, and testing","Business, development, and testing","Business, development, and acceptance testing",C,,
+Which ONE of the following options BEST describes the third test quadrant (3)?,This test quadrant contains smoke tests and non-functional tests (except usability tests). These tests are often automated.,"This test quadrant is business-facing and criticizes the system. It contains exploratory testing, usability testing, and user acceptance testing.","This test quadrant contains functional tests, examples, user story tests, user experience prototypes, API testing, and simulations. These tests check the acceptance criteria and can be manual or automated.",This test quadrant is technology-facing and supports the team. These tests should be automated and included in the continuous integration (CI) process.,C,test quadrant,API testing
+Which ONE of the following options BEST describes black-box test techniques?,Black-Box testing techniques are based on experience with the test object without knowing the internal structure.,"In Black-Box testing techniques, test cases are created based on the software's implementation.",Black-box testing techniques are based on analyzing the test object's specified and implied behavior without knowledge of its internal data structure.,Black-box testing techniques involve analyzing the specified behavior of the test object without knowledge of its internal structure.,D,,
+Which of the following is a typical test objective?,To fix defects efficiently and effectively,To ensure the software is free of defects,To verify that the software meets specified requirements,To confirm that all possible input combinations have been tested,C,,requirements
 "Consider two situations:
 
 (1) A code statement is “return x*y + z”, but should be “return x*(y+z)”
 (2) For the input x=2, y=3, z=4 the system returns 10, but should return 14
 
-Which of the following is TRUE?",Both (1) and (2) are defects,"(1) is an error, (2) is a failure","(1) is a defect, (2) is a failure",Both (1) and (2) are errors,C
+Which of the following is TRUE?",Both (1) and (2) are defects,"(1) is an error, (2) is a failure","(1) is a defect, (2) is a failure",Both (1) and (2) are errors,C,,
 "The Pareto principle states that a few causes are responsible for most effects.
 
-Which test principle illustrates this phenomenon?",Exhaustive testing is impossible,Tests wear out,Defects cluster together,Early testing saves time and money,C
+Which test principle illustrates this phenomenon?",Exhaustive testing is impossible,Tests wear out,Defects cluster together,Early testing saves time and money,C,,
 "Match test activities (1)-(4) with related tasks (P)-(S):
 (1) Test analysis
 (2) Test completion
@@ -23,46 +23,44 @@ Which test principle illustrates this phenomenon?",Exhaustive testing is impossi
 (P) Defining test conditions
 (Q) Reporting defects
 (R) Creating change requests for unresolved defects
-(5) Creating test cases","1P, 2R, 3S, 4Q","1S, 2R, 3P, 4Q","1S, 2Q, 3P, 4R","1P, 2Q, 3S, 4R",D
-Which of the following is a testware created during test analysis?,“Steps: 1) enter valid username; 2) enter a correct password; 3) click “Login”; expected result: the user is logged”,“Check that the user can successfully log in to the application with valid credentials”,“Number of test cases run: 55; number of test cases passed: 35; number of test cases failed: 20”,"“When a user enters valid credentials and clicks the “Login” button, no action occurs, and the user remains on the login page”",B
-How can a tester use traceability?,To calculate requirements coverage after test execution,To derive test data that meet the specified coverage criteria,To analyze the test execution log to detect possible root causes,To ensure consistency and control across IT environments,A
-"Which approach BEST improves team dynamics, enhances communication, and creates synergy by allowing the various skill sets within the team to be leveraged for the benefit of the project?",Collaboration-based test approach,Whole team approach,Exploratory testing,Test-first approach,B
+(5) Creating test cases","1P, 2R, 3S, 4Q","1S, 2R, 3P, 4Q","1S, 2Q, 3P, 4R","1P, 2Q, 3S, 4R",D,,
+Which of the following is a testware created during test analysis?,“Steps: 1) enter valid username; 2) enter a correct password; 3) click “Login”; expected result: the user is logged”,“Check that the user can successfully log in to the application with valid credentials”,“Number of test cases run: 55; number of test cases passed: 35; number of test cases failed: 20”,"“When a user enters valid credentials and clicks the “Login” button, no action occurs, and the user remains on the login page”",B,,
+How can a tester use traceability?,To calculate requirements coverage after test execution,To derive test data that meet the specified coverage criteria,To analyze the test execution log to detect possible root causes,To ensure consistency and control across IT environments,A,,
+"Which approach BEST improves team dynamics, enhances communication, and creates synergy by allowing the various skill sets within the team to be leveraged for the benefit of the project?",Collaboration-based test approach,Whole team approach,Exploratory testing,Test-first approach,B,approach BEST,
 "A developer assumed users would always filter items by category to narrow their search. However, a tester conducted usability testing and found that most users prefer using the search bar instead, highlighting a potential gap in the user interface design.
 
-Which practice allowed the benefit described in the scenario to be achieved?",Shift left,Independence of testing,Confirmation testing,Retrospectives,A
-Which practice should be applied to ALL software development lifecycles?,Test activities should be planned for each iteration separately,Test design for a given test level should begin just after the implementation is done,All test levels should have the same specific test objectives,Each development activity should have a corresponding test activity,D
-Which of the following is NOT an example of a test-first approach to development?,Acceptance Test-Driven Development,Test Coverage-Driven Development,Behavior-Driven Development,Test-Driven Development,B
-Which of the following is an example of a shift left?,Performing non-functional testing using functional test cases,Monitoring system performance after the release,Using Acceptance Test-Driven Development,Participating in retrospectives,C
-Which of the following is an example of how retrospectives can be used for process improvement?,Retrospectives lead to increased project budget,Retrospectives allow for a quick resolution of technical debt,Retrospectives improve the quality of the test basis,Retrospectives facilitate discussions about new product features,C
-What is the difference between confirmation testing and regression testing?,"Confirmation testing verifies that specific defects have been fixed, while regression testing ensures that recent changes have not introduced new defects in existing functionality.","Confirmation testing is performed by developers as unit or unit integration testing, while regression testing is performed by testers as system integration, system, or acceptance testing.",There is no difference. These two terms are synonymous.,"Confirmation testing verifies that the test object works correctly under expected conditions, while regression testing verifies the system's robustness with unexpected or incorrect data.",A
-What kind of work products can be examined by reviews?,Only work products with a structure against which they can be checked by a tool,Only work products that can be read and understood,Only work products that are difficult to interpret by humans,Only non-executable work products,B
-Which of the following statements about static and dynamic testing is TRUE?,Static testing can detect that a component has too many lines of code; dynamic testing can force a component to return the wrong result,Static testing can force a component to return the wrong result; dynamic testing can force a component to return the correct result,Static testing can demonstrate that software fails when given specific input data; dynamic testing finds defects directly,"Static testing can be performed at all test levels; dynamic testing can be performed only at system, system integration, and acceptance test levels",A
-Which role is responsible for ensuring the effective running of review meetings?,Review leader,Facilitator,Scribe,Manager,A
+Which practice allowed the benefit described in the scenario to be achieved?",Shift left,Independence of testing,Confirmation testing,Retrospectives,A,,
+Which practice should be applied to ALL software development lifecycles?,Test activities should be planned for each iteration separately,Test design for a given test level should begin just after the implementation is done,All test levels should have the same specific test objectives,Each development activity should have a corresponding test activity,D,,
+Which of the following is NOT an example of a test-first approach to development?,Acceptance Test-Driven Development,Test Coverage-Driven Development,Behavior-Driven Development,Test-Driven Development,B,"NOT, test-first",
+Which of the following is an example of a shift left?,Performing non-functional testing using functional test cases,Monitoring system performance after the release,Using Acceptance Test-Driven Development,Participating in retrospectives,C,shift left,Using Acceptance
+Which of the following is an example of how retrospectives can be used for process improvement?,Retrospectives lead to increased project budget,Retrospectives allow for a quick resolution of technical debt,Retrospectives improve the quality of the test basis,Retrospectives facilitate discussions about new product features,C,improvement,test basis
+What is the difference between confirmation testing and regression testing?,"Confirmation testing verifies that specific defects have been fixed, while regression testing ensures that recent changes have not introduced new defects in existing functionality.","Confirmation testing is performed by developers as unit or unit integration testing, while regression testing is performed by testers as system integration, system, or acceptance testing.",There is no difference. These two terms are synonymous.,"Confirmation testing verifies that the test object works correctly under expected conditions, while regression testing verifies the system's robustness with unexpected or incorrect data.",A,,have been fixed
+What kind of work products can be examined by reviews?,Only work products with a structure against which they can be checked by a tool,Only work products that can be read and understood,Only work products that are difficult to interpret by humans,Only non-executable work products,B,,understood
+Which of the following statements about static and dynamic testing is TRUE?,Static testing can detect that a component has too many lines of code; dynamic testing can force a component to return the wrong result,Static testing can force a component to return the wrong result; dynamic testing can force a component to return the correct result,Static testing can demonstrate that software fails when given specific input data; dynamic testing finds defects directly,"Static testing can be performed at all test levels; dynamic testing can be performed only at system, system integration, and acceptance test levels",A,,"lines of code, wrong result"
+Which role is responsible for ensuring the effective running of review meetings?,Review leader,Facilitator,Scribe,Manager,A,review meetings?,
 "The development team is finalizing the design of a database schema for a banking application. Before implementation, architects want to get a consensus among team members on the details of this scheme.
 
-Which type of review fits this scenario BEST?",Informal review,Technical review,Inspection,Static analysis,B
+Which type of review fits this scenario BEST?",Informal review,Technical review,Inspection,Static analysis,B,database schema,
 "Consider the following characteristics of test techniques.
 
-(i) They are based on an analysis of the software model
+(i) They are based on an analysis of the software 
 (ii) They are based on an analysis of the test object's internal structure
-(iii) The derived test cases are independent of how software is implemented
+(iii) The derived test cases are independent of how software is 
 (iv) It is difficult to define precise coverage measures for these techniques
 (v) Their effectiveness depends heavily on the tester’s skills and creativity
 
-Which of them describe black-box, white-box, and experience-based test techniques?","(iii), (v) - black-box; (ii), (iv) - white-box; (i) - experience-based","(ii), (iv) - black-box; (i), (v) - white-box; (iii) - experience-based","(i) - black-box; (ii), (iii) - white-box; (iv), (v) - experience-based","(i), (iii) - black-box; (ii) - white-box; (iv), (v) - experience-based",D
+Which of them describe black-box, white-box, and experience-based test techniques?","(iii), (v) - black-box; (ii), (iv) - white-box; (i) - experience-based","(ii), (iv) - black-box; (i), (v) - white-box; (iii) - experience-based","(i) - black-box; (ii), (iii) - white-box; (iv), (v) - experience-based","(i), (iii) - black-box; (ii) - white-box; (iv), (v) - experience-based",D,"model, implemented",
 "You validate the correctness of price calculation in a food ordering application. The input parameter is the order amount (in $), and the result is the final price reflecting the discount. If the order amount is less than $100, the discount is not granted (0% discount). If the order amount is greater than $500, a 50% discount is granted. In other cases, the 10% discount is granted.
 
 You apply equivalence partitioning for the “order amount” domain to check if discounts are granted correctly.
 
-Which test data set achieves the highest coverage?","100.01, 499.99, 500.01","50.99, 500, 500.10","99.99, 100, 500","0, 10, 50",C
+Which test data set achieves the highest coverage?","100.01, 499.99, 500.01","50.99, 500, 500.10","99.99, 100, 500","0, 10, 50",C,"$100, $500, 50%",
 "The temperature controller receives the temperature in full degrees Celsius (°C) as input. For 0 degrees, it returns the message ‘zero temperature’. For positive temperatures, it returns the message ‘positive temperature’. For negative temperatures, it returns the message ‘negative temperature’.
 
 You use a 3-value boundary value analysis to test the controller's behavior.
 
-Which test data set achieves the HIGHEST coverage?","-1°С, 0°С, 1°С, 3°C","0°С, 1°С, 2°С, 3°С","-2°С, -1 °С, 1°С, 2°С","-3°С, 0°С, 1°С, 2°С",A
+Which test data set achieves the HIGHEST coverage?","-1°С, 0°С, 1°С, 3°C","0°С, 1°С, 2°С, 3°С","-2°С, -1 °С, 1°С, 2°С","-3°С, 0°С, 1°С, 2°С",A,,
 "You test a system that grants a driving license. You design test cases based on the following minimized decision table.
-
-
 
 You have already designed three following test cases:
 
@@ -70,10 +68,10 @@ You have already designed three following test cases:
 • 17 years old, passed vision test, failed driving test; expected result: do not grant a license
 • 19 years old, failed both vision and driving tests; expected result: do not grant a license
 
-Which test case needs to be added to this set to achieve full decision table coverage?",No test case is needed; the existing test cases already achieve the required coverage,"17 years old, passed both vision and driving test; expected result: grant a license","18 years old, passed vision test, failed driving test; expected result: do not grant a license",20 years old failed vision test passed driving test-expected result: do not grant a license,C
+Which test case needs to be added to this set to achieve full decision table coverage?",No test case is needed; the existing test cases already achieve the required coverage,"17 years old, passed both vision and driving test; expected result: grant a license","18 years old, passed vision test, failed driving test; expected result: do not grant a license",20 years old failed vision test passed driving test-expected result: do not grant a license,C,18,
 "You work on a project where the executed test set achieved 100% statement coverage.
 
-What is the consequence of this fact?",Each executable statement with a defect had to be exercised at least once,The test set triggered no failures in the tested code,All requirements related to the code under test are met,Each decision outcome in the code had to be evaluated both for true and false,A
+What is the consequence of this fact?",Each executable statement with a defect had to be exercised at least once,The test set triggered no failures in the tested code,All requirements related to the code under test are met,Each decision outcome in the code had to be evaluated both for true and false,A,,least once
 "If:
 
 • EC = number of exercised conditional branches in a code
@@ -81,15 +79,13 @@ What is the consequence of this fact?",Each executable statement with a defect h
 • С = number of conditional branches in a code
 • U = number of unconditional branches in a code
 
-Which metric correctly defines the branch coverage?",ЕС/С + EU/U,(EC+EU) / (C+U),EC/С,EC + EU,B
-What is error guessing?,"A test technique in which the tester anticipates the mistakes the developer might make, defects they might introduce, and failures that may occur due to these defects","A test technique in which a tester designs, implements, and executes tests to cover test conditions from a checklist built based on knowledge about how software fails",A test estimation technique in which testers use their knowledge and experience to estimate the effort needed to fix problems in the test process due to testers’ mistakes,"A type of software testing that identifies vulnerabilities, threats, and risks in a system to ensure its resources are protected from unauthorized access and malicious attacks",A
-Which of the following is TRUE about exploratory testing?,It is more effective when a tester is less experienced and has no domain knowledge,It uses test results to learn more about the test object and create more focused tests,It allows the use of experience-based test techniques but not black-box test techniques,It focuses not only on defect detection but also on defect avoidance through collaboration,B
+Which metric correctly defines the branch coverage?",ЕС/С + EU/U,(EC+EU) / (C+U),EC/С,EC + EU,B,,
+What is error guessing?,"A test technique in which the tester anticipates the mistakes the developer might make, defects they might introduce, and failures that may occur due to these defects","A test technique in which a tester designs, implements, and executes tests to cover test conditions from a checklist built based on knowledge about how software fails",A test estimation technique in which testers use their knowledge and experience to estimate the effort needed to fix problems in the test process due to testers’ mistakes,"A type of software testing that identifies vulnerabilities, threats, and risks in a system to ensure its resources are protected from unauthorized access and malicious attacks",A,,these defects
+Which of the following is TRUE about exploratory testing?,It is more effective when a tester is less experienced and has no domain knowledge,It uses test results to learn more about the test object and create more focused tests,It allows the use of experience-based test techniques but not black-box test techniques,It focuses not only on defect detection but also on defect avoidance through collaboration,B,,focused tests
 "Consider the following two versions of acceptance criteria for a user story: “As a registered user, I want to be able to change my user’s name to update my personal data”
 
-
-
-What is the format of the acceptance criteria in these variants?",Both variants use a scenario-oriented format,Both variants use a rule-oriented format,Variant 1 is rule-oriented; Variant 2 is scenario-oriented,Variant 1 is scenario-oriented; Variant 2 is rule-oriented,C
-Which TWO are the examples of entry criteria for system testing of a food order app? (Choose two.),All functional tests for the payment process are automated,A test basis describing the business rules for discounts is available,All smoke tests of the registering and logging features passed,The appropriate functional tests cover all use cases E. There are no critical and at most 3 major defects unresolved,C
+What is the format of the acceptance criteria in these variants?",Both variants use a scenario-oriented format,Both variants use a rule-oriented format,Variant 1 is rule-oriented; Variant 2 is scenario-oriented,Variant 1 is scenario-oriented; Variant 2 is rule-oriented,C,,
+Which TWO are the examples of entry criteria for system testing of a food order app? (Choose two.),All functional tests for the payment process are automated,A test basis describing the business rules for discounts is available,All smoke tests of the registering and logging features passed,The appropriate functional tests cover all use cases E. There are no critical and at most 3 major defects unresolved,C,TWO,
 "Your team is developing a new functionality for an employee management system, a Simple Reporting feature. The team is tasked with estimating the test effort required to test this feature.
 
 The team used the standard three-point estimation method to provide the predicted effort.
@@ -100,25 +96,25 @@ The team came up with the following estimates:
 • in the most likely scenario, the testing can be done in 2 hours
 • in the worst-case scenario, the testing can be done in 9 hours
 
-What is the team's final estimation of the test effort?",4 hours,2 hours,3 hours,6 hours,C
+What is the team's final estimation of the test effort?",4 hours,2 hours,3 hours,6 hours,C,,
 "You prioritize test cases using the additional coverage prioritization technique, using the requirements coverage as a coverage measure. All four test cases must be executed. The coverage achieved by your test cases is shown in the table below.
 
 
 
-Which test case should be executed LAST?",TC1,TC2,TC3,TC4,C
-"In the testing quadrants model, which testing is business-facing and supports the team?",Security testing,Component testing,API testing,Exploratory testing,D
-What does the risk level depend on?,Risk impact and risk likelihood,Risk likelihood and risk priority,Risk impact and risk severity,Risk priority and risk severity,A
+Which test case should be executed LAST?",TC1,TC2,TC3,TC4,C,,
+"In the testing quadrants model, which testing is business-facing and supports the team?",Security testing,Component testing,API testing,Exploratory testing,D,,
+What does the risk level depend on?,Risk impact and risk likelihood,Risk likelihood and risk priority,Risk impact and risk severity,Risk priority and risk severity,A,,
 "Categorize these risks into project risks and product risks.
 
 (i) Unforeseen technical difficulties, such as integrating with third-party APIs for payment or delivery tracking, could slow down progress
 (ii) Sensitive customer information, such as payment details and addresses, may be exposed due to insufficient security measures
 (iii) Uncontrolled additional feature requests or unclear requirements may lead to delays and budget overruns
 (iv) Limited availability of skilled developers, testers, or designers could hinder the timely delivery of the product
-(v) Confusing navigation may lead to user dissatisfaction, causing a high churn rate","(i), (ii), and (iv) are product risks; (iii) and (v) are project risks","(ii) and (v) are product risks; (i), (iii), and (iv) are project risks","(iii) and (v) are product risks; (i), (ii), and (iv) are project risks","(iii) and (iv) are product risks; (i), (ii) and (v) are project risks",B
-Which type of report will MOST LIKELY contain information about testing planned for the next period?,Test progress report,Defect report,Test completion report,Risk register,A
+(v) Confusing navigation may lead to user dissatisfaction, causing a high churn rate","(i), (ii), and (iv) are product risks; (iii) and (v) are project risks","(ii) and (v) are product risks; (i), (iii), and (iv) are project risks","(iii) and (v) are product risks; (i), (ii), and (iv) are project risks","(iii) and (iv) are product risks; (i), (ii) and (v) are project risks",B,,
+Which type of report will MOST LIKELY contain information about testing planned for the next period?,Test progress report,Defect report,Test completion report,Risk register,A,next period,
 "The customer reported the software failure in the form of a defect report, providing the version number of the software they use. Based on this information, the team identified the files used to build this version and the elements of the environment in which this version was created. This made it possible to identify and fix the defect quickly.
 
-What process enabled the above actions?",Defect management,Configuration management,Test automation,Test estimation,B
+What process enabled the above actions?",Defect management,Configuration management,Test automation,Test estimation,B,,
 "You prepared the following defect report.
 
 Defect ID: DR-00123 Date: 2025-01-12
@@ -136,4 +132,4 @@ Actual result: The “Order Confirmation” button is unresponsive, and no actio
 
 Attachments: Screenshot: [order_button_issue.png], Video: [order_button_issue.mp4]
 
-Which of the following is the BEST way to improve this report to help developers resolve the reported problem?",Add expected results after each step in the “steps to reproduce” section,Add environment data and link to the test case that caused the failure,Reduce severity and priority levels,Add a suggestion how a source code could he chanced to fix the underlying defect,B
+Which of the following is the BEST way to improve this report to help developers resolve the reported problem?",Add expected results after each step in the “steps to reproduce” section,Add environment data and link to the test case that caused the failure,Reduce severity and priority levels,Add a suggestion how a source code could he chanced to fix the underlying defect,B,,Add environment
